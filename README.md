@@ -17,6 +17,7 @@
 
 🌐 **All projects with live demos: [fildiroivladut.github.io](https://fildiroivladut.github.io)**
 
+- **[hiremecoach](https://github.com/FildiroiVladut/hiremecoach)**: honest career coach that scores skills on evidence and ranks career directions (Next.js, TypeScript, PostgreSQL, Claude API) · [live](https://hiremecoach.vercel.app)
 - **[shelf](https://github.com/FildiroiVladut/shelf)**: reading tracker on the Open Library API (React, TypeScript, TanStack Query) · [live](https://shelf-ashen.vercel.app)
 - **[mapYourTrips](https://github.com/FildiroiVladut/mapYourTrips)**: draw your walks, runs and rides on a map, with automatic distance and pace (vanilla JS, Leaflet) · [live](https://fildiroivladut.github.io/mapYourTrips/)
 - **[BudgetControllApp](https://github.com/FildiroiVladut/BudgetControllApp)**: simple budget controller · [live](https://fildiroivladut.github.io/BudgetControllApp/)
