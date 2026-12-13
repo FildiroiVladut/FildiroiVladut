@@ -1,6 +1,6 @@
 ## Hi, I'm Vladut 👋
 
-**Full Stack Developer** focused on AI-powered web apps · Cybernetics graduate · Bucharest, RO
+**Developer** focused on AI-powered web apps · Cybernetics graduate · Bucharest, RO
 
 ### 🛠️ Tech stack
 
